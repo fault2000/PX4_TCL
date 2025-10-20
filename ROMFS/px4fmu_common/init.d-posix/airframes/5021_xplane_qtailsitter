@@ -195,7 +195,7 @@ param set-default EKF2_ASP_DELAY 0.0        # Zero delay for SITL
 param set-default EKF2_WIND_NSD 0.01        # Low wind noise for stable estimation
 
 # --- Accelerometer Bias Estimation ---
-param set-default EKF2_ABIAS_INIT 0.0       # Zero initial bias
+param set-default EKF2_ABIAS_INIT 0.2       # Zero initial bias
 param set-default EKF2_ABL_LIM 0.8          # 0.8 m/s² bias limit
 param set-default EKF2_ABL_TAU 0.1          # Fast bias learning (100ms)
 param set-default EKF2_ACC_NOISE 1.0        # 1.0 m/s² accelerometer noise
